@@ -1,0 +1,6 @@
+@POCBackendAPI_HostAddress = http://localhost:5116
+
+GET {{POCBackendAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
